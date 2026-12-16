@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/style.css?v=202612162201" />
+  <link rel="stylesheet" href="assets/style.css?v=202612162203" />
 </head>
 <body>
 
@@ -90,16 +90,10 @@
               <img id="app-shot" src="assets/screenshot.png" alt="لقطة من التطبيق" onerror="this.remove()" />
               <div class="splash" dir="ltr">
                 <div class="mock-bar"><span>9:41</span><span class="sig"></span></div>
-                <svg class="splash-rings" viewBox="0 0 300 300" aria-hidden="true">
-                  <defs>
-                    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
-                      <stop offset="0" stop-color="#4E12E2" />
-                      <stop offset="1" stop-color="#20015E" />
-                    </linearGradient>
-                  </defs>
-                  <circle cx="110" cy="150" r="78" fill="none" stroke="url(#ring)" stroke-width="18" />
-                  <circle cx="190" cy="150" r="78" fill="none" stroke="url(#ring)" stroke-width="18" />
-                </svg>
+                <div class="splash-bg" aria-hidden="true">
+                  <span class="sb-glow"></span>
+                  <span class="sb-wave"></span>
+                </div>
                 <svg class="splash-arc" viewBox="0 0 300 200" preserveAspectRatio="none" aria-hidden="true">
                   <defs>
                     <linearGradient id="sarc" x1="0" y1="1" x2="1" y2="0">
@@ -267,7 +261,7 @@
     </div>
   </footer>
 
-  <script src="config.js?v=202612162201"></script>
-  <script src="assets/main.js?v=202612162201"></script>
+  <script src="config.js?v=202612162203"></script>
+  <script src="assets/main.js?v=202612162203"></script>
 </body>
 </html>
