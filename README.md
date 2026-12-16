@@ -17,3 +17,6 @@
 1. ارفع الملفات على ريبو جديد.
 2. Settings → Pages → Source: `Deploy from a branch` → `main` / `(root)`.
 3. الصفحة هتكون على: `https://USER.github.io/REPO/`
+
+## بعد أي تعديل في CSS أو JS
+غيّر رقم `?v=` في روابط `style.css` و `main.js` و `config.js` في `index.html`، عشان المتصفحات تجيب النسخة الجديدة على طول بدل النسخة القديمة المحفوظة عندها.
