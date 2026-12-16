@@ -182,6 +182,7 @@ em { font-style: normal; color: var(--orange); }
 }
 .mission-text { padding: 56px 48px; display: flex; flex-direction: column; justify-content: center; gap: 22px; }
 .mission-text p { font-size: clamp(1.4rem, 2.5vw, 2rem); font-weight: 600; line-height: 1.55; }
+.mission-note { color: var(--muted); font-size: 1rem; border-inline-start: 2px solid var(--orange); padding-inline-start: 14px; }
 .mission img { width: 100%; height: 100%; object-fit: cover; min-height: 260px; }
 
 /* Tabs + steps */
