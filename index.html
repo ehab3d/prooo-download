@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PROOO — حمّل التطبيق</title>
+  <meta name="description" content="PROOO يحوّل البيانات إلى وضوح، والاستراتيجية إلى ثقة. حمّل التطبيق لأندرويد وآيفون." />
+  <meta name="theme-color" content="#0C0D11" />
+  <meta property="og:title" content="PROOO — We don't predict. We prepare for the future." />
+  <meta property="og:description" content="حمّل تطبيق PROOO لأندرويد وآيفون." />
+  <meta property="og:image" content="assets/icon.png" />
+  <link rel="icon" href="assets/icon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="logo" aria-label="PROOO">
+        <img src="assets/logo.png" alt="PROOO" />
+      </a>
+      <nav class="nav-links">
+        <a href="#essence">المميزات</a>
+        <a href="#install">طريقة التثبيت</a>
+        <a href="#faq">الأسئلة</a>
+      </nav>
+      <a href="#download" class="btn btn-sm btn-primary">حمّل التطبيق</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="download">
+      <svg class="hero-arc" viewBox="0 0 1200 700" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="arc" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0" stop-color="#FE7500" stop-opacity="0" />
+            <stop offset=".35" stop-color="#FE7500" />
+            <stop offset=".7" stop-color="#4E12E2" />
+            <stop offset="1" stop-color="#4E12E2" stop-opacity="0" />
+          </linearGradient>
+          <filter id="blur"><feGaussianBlur stdDeviation="14" /></filter>
+        </defs>
+        <path d="M-50 690 Q 650 640 1250 80" stroke="url(#arc)" stroke-width="22" fill="none" filter="url(#blur)" opacity=".75" />
+        <path d="M-50 690 Q 650 640 1250 80" stroke="url(#arc)" stroke-width="2.5" fill="none" />
+      </svg>
+
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <span class="label"><span dir="ltr" data-app="name">PROOO HQ</span> <i>/</i> <span dir="ltr" style="text-transform:none">v<span data-app="version">2.2.1</span></span></span>
+          <h1>
+            <span class="en" dir="ltr">WE DON’T PREDICT.<br /><em>WE PREPARE FOR THE FUTURE.</em></span>
+            <span class="ar">مش بنتوقّع المستقبل… <em>بنستعد له.</em></span>
+          </h1>
+          <p class="lead" data-app="tagline">PROOO يحوّل البيانات إلى وضوح، والاستراتيجية إلى ثقة، والقرارات إلى قيمة تدوم — كله في تطبيق واحد.</p>
+
+          <div class="store-buttons">
+            <a id="btn-android" class="store-btn primary" href="#" download>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.6 9.48l1.84-3.18a.38.38 0 0 0-.66-.38l-1.87 3.23a11.4 11.4 0 0 0-9.82 0L5.22 5.92a.38.38 0 0 0-.66.38L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 1.25-1.25A1.25 1.25 0 0 1 7 15.25zm10 0A1.25 1.25 0 1 1 18.25 14 1.25 1.25 0 0 1 17 15.25z"/></svg>
+              <span class="store-label"><small>تحميل مباشر</small><strong dir="ltr">Android APK</strong></span>
+            </a>
+            <a id="btn-ios" class="store-btn" href="#" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.62c-.02-2.33 1.9-3.45 1.99-3.5-1.08-1.58-2.77-1.8-3.37-1.82-1.43-.15-2.8.84-3.52.84-.74 0-1.85-.82-3.04-.8a4.5 4.5 0 0 0-3.8 2.3c-1.62 2.82-.41 6.98 1.17 9.27.77 1.12 1.69 2.37 2.9 2.33 1.16-.05 1.6-.75 3.01-.75 1.4 0 1.8.75 3.03.73 1.25-.02 2.04-1.14 2.8-2.27a9.6 9.6 0 0 0 1.27-2.6 4.04 4.04 0 0 1-2.44-3.73zM14.06 5.77A3.94 3.94 0 0 0 14.97 3a4.04 4.04 0 0 0-2.61 1.35 3.77 3.77 0 0 0-.93 2.71 3.34 3.34 0 0 0 2.63-1.29z"/></svg>
+              <span class="store-label"><small id="ios-small">متاح على</small><strong dir="ltr">iPhone</strong></span>
+              <span class="soon" id="ios-soon" hidden>قريباً</span>
+            </a>
+          </div>
+
+          <ul class="meta">
+            <li><span>الإصدار</span><b dir="ltr" data-app="version">2.2.1</b></li>
+            <li><span>الحجم</span><b dir="ltr" data-app="size">3.9 MB</b></li>
+            <li><span>أندرويد</span><b dir="ltr" data-app="minAndroid">7.0+</b></li>
+            <li><span>آخر تحديث</span><b data-app="updated">—</b></li>
+          </ul>
+          <p class="device-hint" id="device-hint"></p>
+        </div>
+
+        <!-- Phone mockup (mirrors the "Digital product" sheet of the brand guide) -->
+        <div class="hero-visual">
+          <div class="phone">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <!-- لقطة حقيقية من التطبيق: حط assets/screenshot.png وهتظهر هنا تلقائياً -->
+              <img id="app-shot" src="assets/screenshot.png" alt="لقطة من التطبيق" onerror="this.remove()" />
+              <div class="mock" dir="ltr">
+                <div class="mock-bar"><span>9:41</span><span class="sig"></span></div>
+                <img class="mock-logo" src="assets/logo.png" alt="" />
+                <small class="mock-k">Total Portfolio Value</small>
+                <div class="mock-v">$ 8,547,212</div>
+                <div class="mock-up">▲ +2.41%</div>
+                <svg class="mock-chart" viewBox="0 0 260 120" preserveAspectRatio="none" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#FE7500" stop-opacity=".45" />
+                      <stop offset="1" stop-color="#FE7500" stop-opacity="0" />
+                    </linearGradient>
+                  </defs>
+                  <path d="M0 100 L14 92 L26 96 L40 80 L52 86 L66 70 L78 76 L90 60 L104 68 L116 52 L130 62 L142 44 L156 54 L168 38 L182 48 L196 30 L208 42 L222 22 L236 34 L248 14 L260 8 L260 120 L0 120Z" fill="url(#area)" />
+                  <path d="M0 100 L14 92 L26 96 L40 80 L52 86 L66 70 L78 76 L90 60 L104 68 L116 52 L130 62 L142 44 L156 54 L168 38 L182 48 L196 30 L208 42 L222 22 L236 34 L248 14 L260 8" fill="none" stroke="#FE7500" stroke-width="2" />
+                </svg>
+                <div class="mock-range"><span>1D</span><span>1W</span><span class="on">1M</span><span>3M</span><span>1Y</span><span>ALL</span></div>
+                <div class="mock-perf">
+                  <b>Performance</b>
+                  <div><span>Return</span><span class="pos">+24.6%</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Brand essence ===== -->
+    <section class="section container" id="essence">
+      <div class="section-head">
+        <span class="label" dir="ltr">01 / BRAND ESSENCE</span>
+        <h2>ليه <span class="o">PROOO</span>؟</h2>
+        <p>تقنية ذكية وحلول مبنية على البيانات — عشان تاخد قرارك وأنت واثق.</p>
+      </div>
+
+      <div class="essence">
+        <article class="ess">
+          <div class="ess-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="5" cy="5" r="1.6"/><circle cx="19" cy="5" r="1.6"/><circle cx="5" cy="19" r="1.6"/><circle cx="19" cy="19" r="1.6"/><path d="M6.2 6.2 9.8 9.8M17.8 6.2l-3.6 3.6M6.2 17.8l3.6-3.6M17.8 17.8l-3.6-3.6"/></svg></div>
+          <span class="ess-en" dir="ltr">INTELLIGENT</span>
+          <h3>ذكي</h3>
+          <p>رؤى مبنية على البيانات، مش على التخمين.</p>
+        </article>
+        <article class="ess">
+          <div class="ess-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.5"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg></div>
+          <span class="ess-en" dir="ltr">PRECISE</span>
+          <h3>دقيق</h3>
+          <p>تقنية بتشتغل بدقة في كل رقم وكل تحديث.</p>
+        </article>
+        <article class="ess">
+          <div class="ess-icon"><svg viewBox="0 0 24 24"><path d="M5 19 19 5M10 5h9v9"/><path d="M4 12a8 8 0 0 1 8-8"/></svg></div>
+          <span class="ess-en" dir="ltr">FORWARD THINKING</span>
+          <h3>يفكّر لقدّام</h3>
+          <p>دايماً خطوة سابقة — مستعد للي جاي.</p>
+        </article>
+        <article class="ess">
+          <div class="ess-icon"><svg viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.2 2.2 4.4-4.4"/></svg></div>
+          <span class="ess-en" dir="ltr">TRUSTED</span>
+          <h3>موثوق</h3>
+          <p>مبني على الشفافية وحماية بياناتك.</p>
+        </article>
+      </div>
+
+      <div class="visuals">
+        <figure class="vis">
+          <img src="assets/img/speed.jpg" alt="" />
+          <figcaption><span dir="ltr">SPEED</span><b>السرعة</b><small>زخم للأمام بيصنع تأثير.</small></figcaption>
+        </figure>
+        <figure class="vis">
+          <img src="assets/img/connection.jpg" alt="" />
+          <figcaption><span dir="ltr">CONNECTION</span><b>الترابط</b><small>تكامل سلس مبني على الثقة.</small></figcaption>
+        </figure>
+        <figure class="vis">
+          <img src="assets/img/strength.jpg" alt="" />
+          <figcaption><span dir="ltr">STRENGTH</span><b>القوة</b><small>أساس متين، وعين على المستقبل.</small></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== Mission ===== -->
+    <section class="container">
+      <div class="mission">
+        <div class="mission-text">
+          <span class="label" dir="ltr">02 / OUR MISSION</span>
+          <p>تمكين المستثمرين بتقنية ذكية وحلول قائمة على البيانات، <em>لبناء مستقبل أذكى.</em></p>
+        </div>
+        <img src="assets/img/wave.jpg" alt="" />
+      </div>
+    </section>
+
+    <!-- ===== Install ===== -->
+    <section class="section container" id="install">
+      <div class="section-head">
+        <span class="label" dir="ltr">03 / INSTALLATION</span>
+        <h2>إزاي تثبّت التطبيق؟</h2>
+      </div>
+      <div class="tabs" role="tablist">
+        <button class="tab active" role="tab" data-tab="android">أندرويد</button>
+        <button class="tab" role="tab" data-tab="ios">آيفون</button>
+      </div>
+      <div class="tab-panel active" data-panel="android">
+        <ol class="steps">
+          <li><span dir="ltr">01</span><h4>حمّل الملف</h4><p>اضغط زرار <b>Android APK</b> وهيتحمّل الملف على موبايلك.</p></li>
+          <li><span dir="ltr">02</span><h4>افتح الملف</h4><p>من الإشعارات أو من مجلد التنزيلات (Downloads). محتاج أندرويد 7.0 أو أحدث.</p></li>
+          <li><span dir="ltr">03</span><h4>اسمح بالتثبيت</h4><p>لو ظهرت رسالة، فعّل <b>«السماح من هذا المصدر»</b> وارجع اضغط تثبيت.</p></li>
+          <li><span dir="ltr">04</span><h4>جاهز</h4><p>افتح التطبيق وسجّل دخولك وابدأ.</p></li>
+        </ol>
+      </div>
+      <div class="tab-panel" data-panel="ios">
+        <ol class="steps">
+          <li><span dir="ltr">01</span><h4>اضغط زرار iPhone</h4><p>هيفتح لك صفحة التطبيق على App Store أو TestFlight.</p></li>
+          <li><span dir="ltr">02</span><h4>لو TestFlight</h4><p>نزّل تطبيق <b>TestFlight</b> من App Store الأول، وارجع للرابط.</p></li>
+          <li><span dir="ltr">03</span><h4>ثبّت التطبيق</h4><p>اضغط <b>Install / Get</b> واستنى التحميل يخلص.</p></li>
+          <li><span dir="ltr">04</span><h4>جاهز</h4><p>هتلاقي التطبيق على الشاشة الرئيسية.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section container" id="faq">
+      <div class="section-head">
+        <span class="label" dir="ltr">04 / FAQ</span>
+        <h2>أسئلة شائعة</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>هل التطبيق مجاني؟</summary>
+          <p>أيوه، تحميل التطبيق مجاني.</p>
+        </details>
+        <details>
+          <summary>الموبايل بيقول إن الملف ممكن يكون ضار، أعمل إيه؟</summary>
+          <p>دي رسالة عادية بتظهر لأي تطبيق متحمّل من برّه Google Play. الملف رسمي من PROOO، اضغط «تثبيت على أي حال».</p>
+        </details>
+        <details>
+          <summary>ليه مفيش ملف للآيفون زي الأندرويد؟</summary>
+          <p>آبل مش بتسمح بتثبيت التطبيقات من ملفات مباشرة، عشان كده نسخة الآيفون بتتنزل من App Store أو TestFlight.</p>
+        </details>
+        <details>
+          <summary>إزاي أحدّث التطبيق؟</summary>
+          <p>ارجع للصفحة دي وحمّل أحدث إصدار وثبّته فوق القديم — بياناتك مش هتتمسح.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="container">
+      <div class="cta">
+        <img src="assets/logo.png" alt="PROOO" class="cta-logo" />
+        <p class="cta-en" dir="ltr">WE DON’T PREDICT. <em>WE PREPARE FOR THE FUTURE.</em></p>
+        <a href="#download" class="btn btn-primary">حمّل التطبيق الآن</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="label" dir="ltr">PROOO / <span id="year"></span></span>
+      <p>© جميع الحقوق محفوظة لـ PROOO</p>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="assets/main.js"></script>
+</body>
+</html>
