@@ -52,10 +52,28 @@
       if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
     });
   }, { threshold: 0.12 });
-  document.querySelectorAll(".ess, .vis, .mission, .steps, .faq, .cta, .section-head").forEach(function (el) {
+  document.querySelectorAll(".ess, .vis, .mission, .steps, .faq, .cta, .section-head, .chapters, .video-frame").forEach(function (el) {
     el.classList.add("reveal");
     io.observe(el);
   });
 
+
+  // Explainer video chapters
+  var vid = document.getElementById("explainer");
+  var chBtns = Array.prototype.slice.call(document.querySelectorAll("#chapters button"));
+  if (vid && chBtns.length) {
+    chBtns.forEach(function (b) {
+      b.addEventListener("click", function () {
+        vid.currentTime = Number(b.dataset.t);
+        var pr = vid.play(); if (pr && pr.catch) pr.catch(function () {});
+        if (window.innerWidth <= 1000) vid.scrollIntoView({ behavior: "smooth", block: "center" });
+      });
+    });
+    vid.addEventListener("timeupdate", function () {
+      var t = vid.currentTime, cur = null;
+      chBtns.forEach(function (b) { if (Number(b.dataset.t) <= t + 0.25) cur = b; });
+      chBtns.forEach(function (b) { b.classList.toggle("on", b === cur && (t > 0 || !vid.paused)); });
+    });
+  }
   document.getElementById("year").textContent = new Date().getFullYear();
 })();

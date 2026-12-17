@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/style.css?v=202612171253" />
+  <link rel="stylesheet" href="assets/style.css?v=202612171624" />
 </head>
 <body>
 
@@ -26,6 +26,7 @@
         <img src="assets/logo.png" alt="PROOO" />
       </a>
       <nav class="nav-links">
+        <a href="#video">شرح التطبيق</a>
         <a href="#essence">قيمنا</a>
         <a href="#install">طريقة التثبيت</a>
         <a href="#faq">الأسئلة</a>
@@ -78,6 +79,7 @@
             <li><span>أندرويد</span><b dir="ltr" data-app="minAndroid">7.0+</b></li>
             <li><span>آخر تحديث</span><b data-app="updated">17 ديسمبر 2026</b></li>
           </ul>
+          <a href="#video" class="watch-link"><span class="play" aria-hidden="true"></span>اتفرّج على شرح التطبيق <span dir="ltr">(4:38)</span></a>
           <p class="device-hint" id="device-hint"></p>
         </div>
 
@@ -122,10 +124,47 @@
       </div>
     </section>
 
+    <!-- ===== Explainer video ===== -->
+    <section class="section container" id="video">
+      <div class="video-wrap">
+        <div class="video-text">
+          <div class="section-head">
+            <span class="label" dir="ltr">01 / WATCH</span>
+            <h2>اتفرّج: إزاي تستخدم <span class="o">HQ</span></h2>
+            <p>جولة كاملة في التطبيق في أقل من 5 دقايق — من تفعيل التنبيهات لحد المحادثات. اضغط على أي جزء تحت عشان تروحله على طول.</p>
+          </div>
+          <ol class="chapters" id="chapters">
+            <li><button type="button" data-t="0"><span class="ch-t" dir="ltr">0:00</span><span class="ch-n">مقدمة</span></button></li>
+            <li><button type="button" data-t="24"><span class="ch-t" dir="ltr">0:24</span><span class="ch-n">أول خطوة: فعّل التنبيهات</span></button></li>
+            <li><button type="button" data-t="51"><span class="ch-t" dir="ltr">0:51</span><span class="ch-n">جولة في البار الرئيسي</span></button></li>
+            <li><button type="button" data-t="71"><span class="ch-t" dir="ltr">1:11</span><span class="ch-n">ساعة الحضور والبصمة</span></button></li>
+            <li><button type="button" data-t="104"><span class="ch-t" dir="ltr">1:44</span><span class="ch-n">تذكير الحضور</span></button></li>
+            <li><button type="button" data-t="112"><span class="ch-t" dir="ltr">1:52</span><span class="ch-n">ملخص يومك</span></button></li>
+            <li><button type="button" data-t="123"><span class="ch-t" dir="ltr">2:03</span><span class="ch-n">استلم مهمتك</span></button></li>
+            <li><button type="button" data-t="142"><span class="ch-t" dir="ltr">2:22</span><span class="ch-n">عندك أكتر من مهمة؟</span></button></li>
+            <li><button type="button" data-t="150"><span class="ch-t" dir="ltr">2:30</span><span class="ch-n">استلمها حد قبلك؟</span></button></li>
+            <li><button type="button" data-t="165"><span class="ch-t" dir="ltr">2:45</span><span class="ch-n">دورة المهمة وسرعة الاستلام</span></button></li>
+            <li><button type="button" data-t="177"><span class="ch-t" dir="ltr">2:57</span><span class="ch-n">المحادثات</span></button></li>
+            <li><button type="button" data-t="196"><span class="ch-t" dir="ltr">3:16</span><span class="ch-n">ثبّت محادثتك فوق</span></button></li>
+            <li><button type="button" data-t="207"><span class="ch-t" dir="ltr">3:27</span><span class="ch-n">محادثة جديدة</span></button></li>
+            <li><button type="button" data-t="228"><span class="ch-t" dir="ltr">3:48</span><span class="ch-n">ردّ خلال ساعتين</span></button></li>
+            <li><button type="button" data-t="242"><span class="ch-t" dir="ltr">4:02</span><span class="ch-n">زر الرجوع</span></button></li>
+            <li><button type="button" data-t="258"><span class="ch-t" dir="ltr">4:18</span><span class="ch-n">باختصار</span></button></li>
+          </ol>
+        </div>
+        <div class="video-frame">
+          <video id="explainer" controls playsinline preload="metadata" poster="assets/video/poster.jpg">
+            <source src="assets/video/prooo-hq-explainer.mp4" type="video/mp4" />
+            المتصفح بتاعك مش بيدعم تشغيل الفيديو. <a href="assets/video/prooo-hq-explainer.mp4">حمّل الفيديو</a>.
+          </video>
+        </div>
+      </div>
+    </section>
+
     <!-- ===== Brand essence ===== -->
     <section class="section container" id="essence">
       <div class="section-head">
-        <span class="label" dir="ltr">01 / HOW WE WORK</span>
+        <span class="label" dir="ltr">02 / HOW WE WORK</span>
         <h2>إزاي بنشتغل في <span class="o">PROOO</span></h2>
         <p>أربع قيم بتمشي معانا في كل مهمة — وHQ معمول عشان يساعدنا نعيشها كل يوم.</p>
       </div>
@@ -177,7 +216,7 @@
     <section class="container">
       <div class="mission">
         <div class="mission-text">
-          <span class="label" dir="ltr">02 / TO THE TEAM</span>
+          <span class="label" dir="ltr">03 / TO THE TEAM</span>
           <p>إحنا مش بنتوقّع المستقبل — إحنا اللي بنجهّزله. وشغلك النهارده <em>هو اللي بيبني PROOO بكرة.</em></p>
           <small class="mission-note">PROOO HQ هو مقرّك — كل اللي محتاجه عشان تشتغل صح، في مكان واحد.</small>
         </div>
@@ -188,7 +227,7 @@
     <!-- ===== Install ===== -->
     <section class="section container" id="install">
       <div class="section-head">
-        <span class="label" dir="ltr">03 / INSTALLATION</span>
+        <span class="label" dir="ltr">04 / INSTALLATION</span>
         <h2>إزاي تثبّت التطبيق؟</h2>
       </div>
       <div class="tabs" role="tablist">
@@ -216,7 +255,7 @@
     <!-- ===== FAQ ===== -->
     <section class="section container" id="faq">
       <div class="section-head">
-        <span class="label" dir="ltr">04 / FAQ</span>
+        <span class="label" dir="ltr">05 / FAQ</span>
         <h2>أسئلة شائعة</h2>
       </div>
       <div class="faq">
@@ -261,7 +300,7 @@
     </div>
   </footer>
 
-  <script src="config.js?v=202612171253"></script>
-  <script src="assets/main.js?v=202612171253"></script>
+  <script src="config.js?v=202612171624"></script>
+  <script src="assets/main.js?v=202612171624"></script>
 </body>
 </html>
