@@ -9,7 +9,7 @@
 - **اللوجو:** `assets/logo.png` (الشعار الكامل) و `assets/icon.png` (أيقونة التاب).
 
 ## رفع ملف الـ APK
-- **ملف أقل من 100MB:** حطه في `downloads/PROOO-HQ.apk` (الملف الحالي: إصدار 2.2.1).
+- **ملف أقل من 100MB:** حطه في `downloads/PROOO-HQ.apk` (الملف الحالي: إصدار 2.6.0).
 - **الأفضل:** ارفعه في **GitHub Releases** وحط الرابط في `config.js`:
   `https://github.com/USER/REPO/releases/latest/download/prooo.apk`
 

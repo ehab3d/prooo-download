@@ -4,16 +4,16 @@
 window.APP_CONFIG = {
   name: "PROOO HQ",
   tagline: "التطبيق الداخلي لفريق PROOO. التحديثات والتنبيهات وكل جديد في الشغل — يوصلك أول بأول.",
-  version: "2.2.1",
-  size: "3.9 MB",
+  version: "2.6.0",
+  size: "4.0 MB",
   minAndroid: "7.0+",
-  updated: "16 ديسمبر 2026",
+  updated: "17 ديسمبر 2026",
 
   // رابط ملف الـ APK
   //  - لو حطيت الملف في فولدر downloads:  "downloads/prooo.apk"
   //  - أو رابط من GitHub Releases (مُفضّل للملفات الكبيرة):
   //    "https://github.com/USER/REPO/releases/latest/download/prooo.apk"
-  androidUrl: "downloads/PROOO-HQ.apk",
+  androidUrl: "downloads/PROOO-HQ.apk?v=2.6.0",
 
   // رابط الآيفون (App Store أو TestFlight)
   // سيبه فاضي "" عشان يظهر "قريباً"
