@@ -21,7 +21,8 @@ window.APP_CONFIG = {
 
   // صفحة الفيدباك (feedback.html) — بتحفظ الردود في Supabase
   //  - supabaseUrl: من Supabase → Project Settings → API → Project URL
-  //  - supabaseAnonKey: من نفس المكان → anon public key (المفتاح العام، آمن يتحط هنا)
+  //  - supabaseAnonKey: Project Settings → API Keys → Publishable key (sb_publishable_…) أو anon public (eyJ…)
+  //    ده المفتاح العام وآمن يتحط هنا. ممنوع secret / service_role.
   supabaseUrl: "https://kluivumkfrtowwfwxshy.supabase.co",
   supabaseAnonKey: ""
 };

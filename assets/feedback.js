@@ -146,12 +146,12 @@
     btn.disabled = true; btn.textContent = "بيتبعت…";
     fetch(c.supabaseUrl.replace(/\/$/, "") + "/rest/v1/feedback", {
       method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        "apikey": c.supabaseAnonKey,
-        "Authorization": "Bearer " + c.supabaseAnonKey,
-        "Prefer": "return=minimal"
-      },
+      headers: (function () {
+        var h = { "Content-Type": "application/json", "apikey": c.supabaseAnonKey, "Prefer": "return=minimal" };
+        // Legacy anon keys are JWTs ("eyJ…") and also go in Authorization; new sb_publishable_ keys go in apikey only.
+        if (/^eyJ/.test(c.supabaseAnonKey)) h["Authorization"] = "Bearer " + c.supabaseAnonKey;
+        return h;
+      })(),
       body: JSON.stringify(payload)
     }).then(function (res) {
       if (!res.ok) return res.text().then(function (t) { throw new Error(res.status + " " + t); });
