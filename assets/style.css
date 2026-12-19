@@ -322,3 +322,7 @@ em { font-style: normal; color: var(--orange); }
   .chapters li:nth-child(odd) { border-inline-end: 0; }
   .chapters li:nth-last-child(2) { border-bottom: 1px solid var(--line); }
 }
+
+.cta-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.btn-ghost { border: 1px solid var(--line-2); color: var(--white); background: rgba(255,255,255,.03); }
+.btn-ghost:hover { border-color: var(--orange); color: var(--orange-2); transform: translateY(-2px); }

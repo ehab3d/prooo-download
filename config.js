@@ -17,5 +17,11 @@ window.APP_CONFIG = {
 
   // رابط الآيفون (App Store أو TestFlight)
   // سيبه فاضي "" عشان يظهر "قريباً"
-  iosUrl: ""
+  iosUrl: "",
+
+  // صفحة الفيدباك (feedback.html) — بتحفظ الردود في Supabase
+  //  - supabaseUrl: من Supabase → Project Settings → API → Project URL
+  //  - supabaseAnonKey: من نفس المكان → anon public key (المفتاح العام، آمن يتحط هنا)
+  supabaseUrl: "https://kluivumkfrtowwfwxshy.supabase.co",
+  supabaseAnonKey: ""
 };
