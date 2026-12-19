@@ -36,6 +36,6 @@ create policy "admins can read feedback"
   using (public.is_feedback_admin());
 grant select on table public.feedback to authenticated;
 
--- ⬇️ غيّر الإيميل ده لإيميلك (بحروف صغيرة)
-insert into public.feedback_admins (email) values ('your-email@example.com')
+-- ⬇️ غيّر الإيميل ده لإيميلك (الحروف الكبيرة بتتحوّل لصغيرة لوحدها)
+insert into public.feedback_admins (email) values (lower(btrim('your-email@example.com')))
 on conflict (email) do nothing;
