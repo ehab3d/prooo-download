@@ -23,6 +23,6 @@ window.APP_CONFIG = {
   //  - supabaseUrl: من Supabase → Project Settings → API → Project URL
   //  - supabaseAnonKey: Project Settings → API Keys → Publishable key (sb_publishable_…) أو anon public (eyJ…)
   //    ده المفتاح العام وآمن يتحط هنا. ممنوع secret / service_role.
-  supabaseUrl: "https://kluivumkfrtowwfwxshy.supabase.co",
-  supabaseAnonKey: ""
+  supabaseUrl: "https://ztvqlzllhqseupoowocl.supabase.co",
+  supabaseAnonKey: "sb_publishable_Hi862sR2tmmom0h1OO9YUw_Dz78AQqP"
 };
