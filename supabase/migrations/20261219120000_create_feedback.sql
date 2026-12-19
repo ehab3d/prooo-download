@@ -1,6 +1,7 @@
 -- =====================================================
 --  PROOO HQ — جدول الفيدباك
---  شغّل الملف ده مرة واحدة من: Supabase → SQL Editor → New query → Run
+--  بيتطبّق تلقائياً من تكامل Supabase مع GitHub عند الـ push على main.
+--  (أو شغّله يدوياً مرة واحدة من: Supabase → SQL Editor → New query → Run)
 -- =====================================================
 
 create table if not exists public.feedback (
