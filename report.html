@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PROOO HQ — تقرير آراء الفريق</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#0C0D11" />
+  <link rel="icon" href="assets/icon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css?v=202612191134" />
+  <link rel="stylesheet" href="assets/report.css?v=202612191134" />
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="./" class="logo" aria-label="PROOO"><img src="assets/logo.png" alt="PROOO" /></a>
+      <div class="nav-actions">
+        <span class="who" id="who" hidden></span>
+        <button type="button" class="btn btn-sm rp-btn" id="logout-btn" hidden>خروج</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Login ===== -->
+  <main class="container rp-login" id="login-view" hidden>
+    <form class="rp-card login-card" id="login-form" novalidate>
+      <span class="label" dir="ltr">PROOO HQ / REPORT</span>
+      <h1>تقرير آراء الفريق</h1>
+      <p>الصفحة دي للإدارة بس. سجّل دخولك بحساب الأدمن.</p>
+      <label for="email">الإيميل</label>
+      <input id="email" type="email" autocomplete="username" dir="ltr" required />
+      <label for="password">كلمة السر</label>
+      <input id="password" type="password" autocomplete="current-password" dir="ltr" required />
+      <p class="rp-error" id="login-error" role="alert" hidden></p>
+      <button type="submit" class="btn btn-primary" id="login-btn">دخول</button>
+    </form>
+  </main>
+
+  <!-- ===== Report ===== -->
+  <main class="container rp-main" id="report-view" hidden>
+    <section class="rp-head">
+      <div>
+        <span class="label" dir="ltr">PROOO HQ / FEEDBACK REPORT</span>
+        <h1>تقرير آراء الفريق</h1>
+        <p class="rp-sub" id="rp-sub"></p>
+      </div>
+      <div class="rp-tools no-print">
+        <div class="seg" role="radiogroup" aria-label="الفترة" id="period">
+          <button type="button" data-days="0" class="on">كل الفترة</button>
+          <button type="button" data-days="30">آخر 30 يوم</button>
+          <button type="button" data-days="7">آخر 7 أيام</button>
+        </div>
+        <button type="button" class="btn btn-sm rp-btn" id="refresh-btn">تحديث</button>
+        <button type="button" class="btn btn-sm rp-btn" id="csv-btn">تصدير Excel / CSV</button>
+        <button type="button" class="btn btn-sm btn-primary" id="print-btn">طباعة / PDF</button>
+      </div>
+    </section>
+
+    <div id="rp-empty" class="rp-card rp-empty" hidden>
+      <h2>مفيش ردود في الفترة دي لسه</h2>
+      <p>ابعت لينك صفحة الرأي للتيم: <a href="feedback.html" dir="ltr">ehab3d.github.io/prooo-download/feedback.html</a></p>
+    </div>
+
+    <div id="rp-body">
+      <!-- KPIs -->
+      <section class="kpis" id="kpis"></section>
+
+      <div class="grid-2">
+        <section class="rp-card">
+          <h2>توزيع التقييم</h2>
+          <p class="rp-note" id="rating-note"></p>
+          <div class="bars" id="rating-bars"></div>
+        </section>
+        <section class="rp-card">
+          <h2>بيستخدموا التطبيق قد إيه؟</h2>
+          <p class="rp-note">عدد اللي جاوبوا على السؤال</p>
+          <div class="bars" id="usage-bars"></div>
+        </section>
+      </div>
+
+      <section class="rp-card">
+        <h2>سهولة كل جزء في التطبيق</h2>
+        <p class="rp-note">مترتبة من الأصعب للأسهل. النِسَب من اللي استخدموا الجزء بس — «ما استخدمتوش» محسوبة على جنب.</p>
+        <ul class="legend" aria-hidden="true">
+          <li><i class="sw sw-easy"></i>سهل</li>
+          <li><i class="sw sw-mid"></i>متوسط</li>
+          <li><i class="sw sw-hard"></i>صعب</li>
+        </ul>
+        <div class="ease-chart" id="ease-chart"></div>
+      </section>
+
+      <div class="grid-2">
+        <section class="rp-card">
+          <h2>المشاكل اللي قابلتهم</h2>
+          <p class="rp-note" id="problems-note"></p>
+          <div class="bars" id="problem-bars"></div>
+        </section>
+        <section class="rp-card">
+          <h2>أول انطباع وفيديو الشرح</h2>
+          <p class="rp-note">كان واضح يعملوا إيه أول ما فتحوا التطبيق؟</p>
+          <div class="bars" id="first-bars"></div>
+          <p class="rp-note rp-gap">فيديو الشرح ساعدهم؟</p>
+          <div class="bars" id="video-bars"></div>
+        </section>
+      </div>
+
+      <section class="rp-card">
+        <h2>تفاصيل المشاكل <span class="count" id="details-count"></span></h2>
+        <p class="rp-note">اللي كتبه التيم عن المشاكل، الأحدث الأول.</p>
+        <div class="voices" id="problem-voices"></div>
+      </section>
+
+      <section class="rp-card">
+        <h2>أفكار التيم</h2>
+        <div class="tabs no-print" role="tablist" id="idea-tabs">
+          <button type="button" class="tab active" data-k="wish">نفسهم يتضاف</button>
+          <button type="button" class="tab" data-k="disliked">مضايقهم</button>
+          <button type="button" class="tab" data-k="liked">عاجبهم</button>
+          <button type="button" class="tab" data-k="other_notes">ملاحظات تانية</button>
+        </div>
+        <div id="idea-panels"></div>
+      </section>
+
+      <section class="rp-card">
+        <div class="table-head">
+          <h2>كل الردود <span class="count" id="all-count"></span></h2>
+          <input type="search" id="search" class="no-print" placeholder="دوّر باسم أو كلمة…" />
+        </div>
+        <div class="table-wrap">
+          <table class="rp-table">
+            <thead><tr><th>التاريخ</th><th>الاسم</th><th>القسم</th><th>التقييم</th><th>المشاكل</th><th>الجهاز</th></tr></thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+        <p class="rp-note no-print">اضغط على أي ردّ عشان تشوف إجاباته كاملة.</p>
+      </section>
+    </div>
+  </main>
+
+  <div class="tip" id="tip" role="tooltip" hidden></div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="label" dir="ltr">PROOO / <span id="year"></span></span>
+      <p>تقرير داخلي — للإدارة فقط</p>
+    </div>
+  </footer>
+
+  <script src="config.js?v=202612191134"></script>
+  <script src="assets/report.js?v=202612191134"></script>
+</body>
+</html>
